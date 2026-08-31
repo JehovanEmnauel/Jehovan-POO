@@ -28,6 +28,8 @@ class estudiante{
  alumno1.mensajereprobado(80);
  alumno1.mensaje();
 
+ //para ver si me sirvio 
+
  
 
 
